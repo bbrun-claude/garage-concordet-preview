@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garage Concordet — Réparation automobile à Issoire (63)</title>
+<meta name="description" content="Garage Concordet à Issoire. Réparation, entretien, diagnostic automobile. Plus de 40 ans d'expérience au service de votre véhicule.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:#1e293b;line-height:1.6}
+a{color:inherit;text-decoration:none}
+
+header{background:#1b2a4a;color:#fff;padding:1rem 2rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:700;letter-spacing:1px}
+.logo span{color:#c0392b}
+nav a{color:#cbd5e1;margin-left:1.5rem;font-size:.95rem;transition:color .2s}
+nav a:hover{color:#c0392b}
+
+.hero{background:linear-gradient(135deg,#1b2a4a 0%,#2d3e5e 100%);color:#fff;padding:5rem 2rem;text-align:center}
+.hero h1{font-size:2.4rem;margin-bottom:1rem;line-height:1.2}
+.hero p{font-size:1.15rem;max-width:600px;margin:0 auto 2rem;opacity:.9}
+.btn{display:inline-block;background:#c0392b;color:#fff;padding:.85rem 2rem;border-radius:6px;font-weight:600;font-size:1rem;transition:background .2s}
+.btn:hover{background:#a93226}
+
+section{padding:4rem 2rem;max-width:1100px;margin:0 auto}
+h2{font-size:1.8rem;color:#1b2a4a;margin-bottom:2rem;text-align:center}
+
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem}
+.service-card{background:#f8fafc;border-radius:10px;padding:2rem;border-left:4px solid #c0392b;transition:transform .2s}
+.service-card:hover{transform:translateY(-3px)}
+.service-card h3{color:#1b2a4a;margin-bottom:.5rem;font-size:1.15rem}
+.service-card p{color:#64748b;font-size:.95rem}
+
+.about{background:#f1f5f9}
+.about-inner{max-width:1100px;margin:0 auto;padding:4rem 2rem}
+.about-content{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-top:2rem}
+.about-text p{margin-bottom:1rem;color:#475569}
+.about-highlights{display:flex;flex-direction:column;gap:1rem}
+.highlight{background:#fff;padding:1.2rem;border-radius:8px;display:flex;align-items:center;gap:1rem;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.highlight-num{font-size:1.8rem;font-weight:700;color:#c0392b;min-width:60px;text-align:center}
+.highlight-text{font-size:.95rem;color:#1b2a4a;font-weight:500}
+
+.contact{background:#1b2a4a;color:#fff;padding:4rem 2rem;text-align:center}
+.contact h2{color:#fff}
+.contact-info{display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;margin-top:2rem}
+.contact-item{font-size:1.1rem}
+.contact-item strong{color:#c0392b;display:block;margin-bottom:.3rem;font-size:.85rem;text-transform:uppercase;letter-spacing:1px}
+
+footer{background:#0f1a2e;color:#94a3b8;text-align:center;padding:1.5rem;font-size:.85rem}
+
+@media(max-width:768px){
+  header{flex-direction:column;text-align:center;gap:.8rem}
+  nav a{margin:0 .8rem}
+  .hero h1{font-size:1.8rem}
+  .hero{padding:3rem 1.5rem}
+  .about-content{grid-template-columns:1fr}
+  .contact-info{flex-direction:column;gap:1.5rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Garage <span>Concordet</span></div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#apropos">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Votre garagiste de confiance<br>à Issoire</h1>
+  <p>Entretien, réparation et diagnostic de votre véhicule. Plus de 40 ans d'expertise automobile au cœur de l'Auvergne.</p>
+  <a href="#contact" class="btn">Prendre rendez-vous</a>
+</section>
+
+<section id="services">
+  <h2>Nos services</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <h3>Mécanique générale</h3>
+      <p>Révision, vidange, distribution, embrayage, freins. Entretien complet de votre véhicule toutes marques.</p>
+    </div>
+    <div class="service-card">
+      <h3>Diagnostic électronique</h3>
+      <p>Lecture des codes défaut, remise à zéro des voyants, diagnostic approfondi des systèmes embarqués.</p>
+    </div>
+    <div class="service-card">
+      <h3>Pneumatiques</h3>
+      <p>Vente et montage de pneus, équilibrage, géométrie. Toutes dimensions, toutes marques, au meilleur prix.</p>
+    </div>
+    <div class="service-card">
+      <h3>Climatisation</h3>
+      <p>Recharge, détection de fuites, nettoyage du circuit. Retrouvez un confort optimal été comme hiver.</p>
+    </div>
+    <div class="service-card">
+      <h3>Échappement &amp; FAP</h3>
+      <p>Remplacement de ligne d'échappement, nettoyage de filtre à particules, mise en conformité.</p>
+    </div>
+    <div class="service-card">
+      <h3>Préparation contrôle technique</h3>
+      <p>Pré-contrôle gratuit et mise en conformité pour passer le CT sereinement, sans contre-visite.</p>
+    </div>
+  </div>
+</section>
+
+<div class="about" id="apropos">
+  <div class="about-inner">
+    <h2>Garage Concordet</h2>
+    <div class="about-content">
+      <div class="about-text">
+        <p>Installé au 66 rue du 8 Mai à Issoire, le Garage Concordet est un acteur incontournable de la réparation automobile dans le Puy-de-Dôme depuis 1979.</p>
+        <p>Dirigé par Virginie Buono, notre atelier allie savoir-faire traditionnel et équipements modernes pour assurer un service de qualité sur tous types de véhicules.</p>
+        <p>Notre engagement : un travail soigné, des pièces de qualité, et des tarifs transparents. Chaque intervention est expliquée en détail avant d'être réalisée.</p>
+      </div>
+      <div class="about-highlights">
+        <div class="highlight">
+          <div class="highlight-num">1979</div>
+          <div class="highlight-text">Année de création du garage</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-num">45+</div>
+          <div class="highlight-text">Années d'expérience automobile</div>
+        </div>
+        <div class="highlight">
+          <div class="highlight-num">5★</div>
+          <div class="highlight-text">Avis clients sur Google</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="contact" id="contact">
+  <h2>Nous contacter</h2>
+  <p style="opacity:.85;margin-bottom:1rem">Pour un rendez-vous ou un devis, contactez-nous directement.</p>
+  <div class="contact-info">
+    <div class="contact-item">
+      <strong>Email</strong>
+      concordet.issoire@wanadoo.fr
+    </div>
+    <div class="contact-item">
+      <strong>Adresse</strong>
+      66 rue du 8 Mai<br>63500 Issoire
+    </div>
+    <div class="contact-item">
+      <strong>Horaires</strong>
+      Lun-Ven : 8h-12h / 14h-18h
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Garage Concordet — 66 rue du 8 Mai, 63500 Issoire — Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
